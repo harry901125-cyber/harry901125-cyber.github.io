@@ -1,67 +1,51 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
+<!doctype html>
+<html lang="zh-Hant-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>V-Tracker｜官方網站</title>
-
-    <meta name="description"
-          content="V-Tracker 官方網站，輕鬆追蹤 VTuber 與 YouTuber 的最新影片及直播動態。">
-
-    <meta property="og:site_name" content="V-Tracker">
-    <meta property="og:title" content="V-Tracker｜官方網站">
-    <meta property="og:type" content="website">
-    <meta property="og:url"
-          content="https://harry901125-cyber.github.io/">
-    <meta property="og:image"
-          content="https://harry901125-cyber.github.io/favicon.jpg">
-
-    <!-- 網站圖示 -->
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg">
-    <link rel="apple-touch-icon" href="/favicon.jpg">
-
-    <!-- 標準網址 -->
-    <link rel="canonical"
-          href="https://harry901125-cyber.github.io/">
-
-    <!-- Google 搜尋網站名稱 -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "V-Tracker",
-      "alternateName": "V-Tracker 官方網站",
-      "url": "https://harry901125-cyber.github.io/"
-    }
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V-Tracker 官方首頁｜Android 與 iOS</title>
+<meta name="description" content="用 V-Tracker 追蹤你喜愛的創作者，查看最新影片與直播。選擇 Android 或 iOS / iPadOS 前往各平台官網。">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:42px 20px;background:radial-gradient(ellipse at 50% 15%,#432972,transparent 66%),#100d1c;color:white;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft JhengHei",sans-serif;text-align:center}
+main{width:min(100%,620px)}
+.brand{position:relative;display:grid;place-items:center;height:140px}
+.orbit{position:absolute;width:min(100%,360px);height:auto}
+.logo{position:relative;display:grid;place-items:center;width:94px;height:94px;border-radius:27px;background:linear-gradient(135deg,#b9a5ff,#8845d8);box-shadow:0 14px 50px #9975ff55,inset 0 1px 2px #fff7}
+h1{font-size:clamp(44px,10vw,76px);letter-spacing:-.045em;margin:12px 0;line-height:1.12}
+p{color:#d6cfe8;font-size:clamp(16px,3vw,19px);letter-spacing:.07em;margin:16px 0 40px}
+nav{display:flex;justify-content:center;gap:16px}
+a{display:flex;align-items:center;justify-content:center;gap:11px;width:214px;min-height:60px;background:#c1afff;color:#211536;font-size:18px;font-weight:650;text-decoration:none;border-radius:40px;border:1px solid #ffffff38;box-shadow:0 8px 24px #0002}
+a+a{background:#ffffff12;color:#fff}
+a:hover{background:#d9ceff;color:#211536;transform:translateY(-3px)}
+a:focus-visible{outline:3px solid white;outline-offset:5px}
+@media(prefers-reduced-motion:no-preference){a{transition:transform .18s,background .18s,color .18s}}
+@media(max-width:510px){nav{flex-direction:column;align-items:center;gap:14px}a{width:min(100%,280px);min-height:56px}p{margin-bottom:32px}}
+</style>
 </head>
-
-<body style="background:#121212;color:white;
-text-align:center;font-family:sans-serif;padding-top:15vh;">
-
-    <!-- V-Tracker 圖示 -->
-    <img src="/favicon.jpg"
-         width="100"
-         alt="V-Tracker"
-         style="border-radius:24px;">
-
-    <h1>V-Tracker</h1>
-
-    <p>輕鬆追蹤你喜愛的 VTuber 與 YouTuber</p>
-
-    <p>
-        <a href="/VTracker-Web/" style="color:#CEADFF;">
-            Android 官方網站
-        </a>
-    </p>
-
-    <p>
-        <a href="/V-Tracker-iOS-Web/" style="color:#CEADFF;">
-            iOS 官方網站
-        </a>
-    </p>
-
+<body>
+<main>
+<div class="brand" aria-hidden="true">
+<svg class="orbit" viewBox="0 0 360 150" fill="none">
+<g stroke="#c9b2ff" stroke-opacity=".32" transform="rotate(-12 180 75)">
+<ellipse cx="180" cy="75" rx="148" ry="38"/>
+<circle cx="52" cy="94" r="3" fill="#dfceff"/>
+<circle cx="303" cy="54" r="4" fill="#b9a5ff"/>
+</g>
+<path fill="#e5dcff" d="M78 25q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11M277 99q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/>
+</svg>
+<div class="logo"><svg width="45" height="45" viewBox="0 0 48 48"><path fill="white" d="M12 8Q12 3 17 6L43 21Q48 24 43 27L17 42Q12 45 12 40Z"/></svg></div>
+</div>
+<h1>V-Tracker</h1>
+<p>追蹤你喜愛的創作者</p>
+<nav aria-label="選擇平台">
+<a href="https://harry901125-cyber.github.io/VTracker-Web/">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="currentColor"><path d="M1 20a12 12 0 0 1 24 0H1" mask="url(#eyes)"/><mask id="eyes"><rect width="26" height="26" fill="white"/><circle cx="7.5" cy="15" r="1.3" fill="black"/><circle cx="18.5" cy="15" r="1.3" fill="black"/></mask><path d="m8 10-3-5m13 5 3-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+Android</a>
+<a href="https://harry901125-cyber.github.io/V-Tracker-iOS-Web/">
+<svg aria-hidden="true" width="25" height="25" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 20H5q-2 0-2-2V5q0-2 2-2h13q2 0 2 2v2"/><rect x="10" y="9" width="13" height="15" rx="2.5"/><path d="M15 21h3" stroke-linecap="round"/></svg>
+iOS / iPadOS</a>
+</nav>
+</main>
 </body>
 </html>
