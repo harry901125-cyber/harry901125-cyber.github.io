@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>V-Tracker 官方首頁｜Android 與 iOS</title>
-<meta name="description" content="用 V-Tracker 追蹤你喜愛的創作者，查看最新影片與直播。選擇 Android 或 iOS / iPadOS 前往各平台官網。">
+<title>V-Tracker 官方首頁｜VTuber 直播週表、Android 與 iOS</title>
+<meta name="description" content="用 V-Tracker 追蹤你喜愛的創作者，查看 VTuber 直播週表、最新影片與直播。選擇 Android 或 iOS / iPadOS 前往各平台官網。">
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:42px 20px;background:radial-gradient(ellipse at 50% 15%,#432972,transparent 66%),#100d1c;color:white;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft JhengHei",sans-serif;text-align:center}
@@ -27,6 +27,83 @@ a:focus-visible{outline:3px solid white;outline-offset:5px}
 .vt-privacy:focus-visible{outline:2px solid #d0bdff;outline-offset:2px;border-radius:6px}
 footer{margin-top:24px}
 footer .vt-privacy{width:auto;background:none;box-shadow:none;border:0;transform:none}
+</style>
+<style>
+/* V-Tracker public schedule */
+#weekly{box-sizing:border-box;scroll-margin-top:16px;min-width:0;text-align:left;border:1px solid #cdbbff32;border-radius:24px;overflow:hidden;color:#faf8ff;background:linear-gradient(152deg,#2b2145 0,#1c182e 39%,#191629 100%);box-shadow:0 12px 50px #07031733;font:500 14px/1.4 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:normal;padding:12px 18px 0;font-variant-numeric:tabular-nums}
+#weekly *{box-sizing:border-box}
+#weekly [hidden]{display:none!important}
+#weekly a,#weekly button{margin:0;padding:0;gap:0;font:inherit;border:none;box-shadow:none;width:auto;min-height:0;transform:none;cursor:pointer;text-decoration:none;color:inherit;background:transparent;touch-action:manipulation;transition:background .16s,color .16s}
+#weekly :is(a,button):focus-visible{outline:3px solid #dbcaff;outline-offset:1px}
+#weekly .vw-head,#weekly .vw-head h2,#weekly .vw-head a,#weekly .vw-info,#weekly .vw-foot,#weekly .vw-note{display:flex;align-items:center}
+#weekly .vw-head{flex-wrap:wrap;justify-content:space-between;gap:2px 10px;padding-bottom:9px}
+#weekly .vw-head h2{color:#faf7ff;text-align:left;gap:9px;margin:0;font-weight:700;font-size:19px;line-height:1.3}
+#weekly svg{flex:none}
+#weekly .vw-head h2 svg{color:#c1afff}
+#weekly .vw-head a{min-height:42px;gap:4px;font-size:14px;font-weight:650;color:#d4c6ff}
+#weekly .vw-head a:is(:hover,:focus-visible),#weekly .vw-foot button:hover{color:white;text-decoration:underline;text-underline-offset:.2em}
+#weekly .vw-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+#weekly .vw-days button{display:flex;align-items:center;flex-direction:column;justify-content:center;min-width:0;min-height:62px;gap:1px;border-radius:13px;background:#ffffff09;color:#c8bfdc;font-size:12px;line-height:1.4;white-space:nowrap}
+#weekly .vw-days button b{font-size:14px;font-weight:650;letter-spacing:-.01em;color:#fff}
+#weekly .vw-days button::after{content:"";width:4px;height:4px;border-radius:50%;margin-top:2px}
+#weekly .vw-days button.vw-dot::after{background:#b89aff}
+#weekly .vw-days button[aria-current=date]{box-shadow:inset 0 0 0 1px #b29aef}
+#weekly .vw-days button:hover,#weekly .vw-entry:hover{background:#ffffff12}
+#weekly .vw-days button[aria-pressed=true]{color:#2d1e4c;background:#c3afff}
+#weekly .vw-days button[aria-pressed=true] b{color:inherit}
+#weekly .vw-days button.vw-dot[aria-pressed=true]::after{background:#412468}
+#weekly .vw-info{color:#c6bbdc;font-size:12px;justify-content:space-between;gap:4px;padding:10px 4px 8px}
+#weekly .vw-entry{display:grid;align-items:center;justify-content:stretch;grid-template-columns:52px 36px minmax(0,1fr) 18px;gap:12px;border-radius:0;color:inherit;min-height:59px;padding:7px 6px;border-top:1px solid #ffffff14}
+#weekly .vw-time{color:#d1c0ff;font-weight:700;font-size:15px}
+#weekly .vw-time small{display:block;color:#ffd196;font-size:11px;font-weight:550}
+#weekly .vw-avatar{position:relative;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;overflow:hidden;background:#544179;color:white}
+#weekly .vw-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#413455}
+#weekly .vw-title{display:grid;min-width:0;gap:1px}
+#weekly .vw-title>*{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#weekly .vw-title strong{font-size:14px;font-weight:650;color:#fcfaff}
+#weekly .vw-title span{font-size:12px;color:#c4bad8}
+#weekly .vw-entry svg{color:#ac9acb}
+#weekly .vw-foot{border-top:1px solid #ffffff14;gap:2px 12px;justify-content:space-between;min-height:45px;flex-wrap:wrap;color:#b5a9c9;font-size:12px;padding:0 4px}
+#weekly .vw-foot button{min-height:44px;color:#d5c7ff;font-weight:650}
+#weekly .vw-note{justify-content:center;min-height:65px;text-align:center;gap:10px;color:#d6ccea;font-size:14px;padding:10px 0}
+#weekly .vw-note button{color:#e7dfff;text-decoration:underline;min-height:40px;text-underline-offset:.2em}
+@media(min-width:780px){
+  #weekly.vw-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.32fr);column-gap:28px;align-items:start;padding:18px 24px 6px}
+  #weekly.vw-wide .vw-head{grid-column:1;grid-row:1;padding-bottom:0}
+  #weekly.vw-wide .vw-pick{grid-column:1;grid-row:2;align-self:start;padding-top:10px}
+  #weekly.vw-wide .vw-list{grid-column:2;grid-row:1/3;min-height:168px}
+  #weekly.vw-wide .vw-entry:first-child{border-top:none}
+  #weekly.vw-wide .vw-foot,#weekly.vw-wide .vw-note{grid-column:1/-1}
+  #weekly.vw-wide .vw-days button{min-height:72px}
+}
+@media(max-width:470px){
+  #weekly{padding:9px 10px 0;border-radius:20px}
+  #weekly .vw-head{padding:0 3px 7px;gap:1px 6px}
+  #weekly .vw-head h2{gap:6px;font-size:16px}
+  #weekly .vw-head h2 svg{width:19px}
+  #weekly .vw-head a{font-size:13px}
+  #weekly .vw-days{gap:3px}
+  #weekly .vw-days button{min-height:58px;border-radius:10px;font-size:11px}
+  #weekly .vw-days button b{font-size:13px}
+  #weekly .vw-entry{grid-template-columns:45px 32px minmax(0,1fr) 16px;gap:8px;padding-inline:3px}
+  #weekly .vw-avatar{height:32px;width:32px}
+  #weekly .vw-time{font-size:14px}
+  #weekly .vw-info,#weekly .vw-foot{font-size:11px}
+  #weekly .vw-foot{padding-block:4px;gap:0 6px}
+}
+@media(max-width:360px){#weekly .vw-days button b{font-size:11px}#weekly .vw-head h2 svg{display:none}#weekly .vw-head h2{font-size:15px}#weekly .vw-head a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#weekly a,#weekly button{transition:none}}
+
+body{padding:22px 18px 12px;grid-template-columns:minmax(0,1fr)}
+main{max-width:560px;min-width:0}
+.brand{height:94px}.orbit{width:min(98%,294px)}.logo{width:72px;height:72px;border-radius:22px}.logo svg{width:36px;height:36px}
+h1{font-size:clamp(42px,8vw,60px);margin:10px 0 0}main>p{font-size:17px;margin:9px 0 23px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+nav a{width:auto;min-width:0;font-size:17px;min-height:54px}
+#weekly{margin:24px auto 0}
+footer{margin-top:8px}
+@media(max-width:510px){body{padding:12px 14px 4px}.brand{height:80px}.logo{width:62px;height:62px;border-radius:19px}.orbit{max-width:250px}.logo svg{width:31px;height:31px}nav{gap:10px}nav a{font-size:15px;min-height:48px;gap:7px}nav a svg{width:22px;height:22px}main>p{font-size:15px;margin:6px 0 18px}#weekly{margin-top:19px}}
+@media(max-width:350px){nav a{font-size:13px;gap:5px}nav a svg{width:18px}}
 </style>
 </head>
 <body>
@@ -52,7 +129,153 @@ Android</a>
 <svg aria-hidden="true" width="25" height="25" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 20H5q-2 0-2-2V5q0-2 2-2h13q2 0 2 2v2"/><rect x="10" y="9" width="13" height="15" rx="2.5"/><path d="M15 21h3" stroke-linecap="round"/></svg>
 iOS / iPadOS</a>
 </nav>
+<section id="weekly" aria-labelledby="vw-title">
+  <div class="vw-head">
+    <h2 id="vw-title">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18"/><path d="m10 13 4 2.5-4 2.5z" fill="currentColor" stroke-width="1.2"/></svg>
+      <span>VTuber 直播週表</span>
+    </h2>
+    <a href="https://vtracker-weekly.blueecho128.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+      <span>完整週表</span>
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg>
+    </a>
+  </div>
+  <div class="vw-pick" hidden>
+    <div class="vw-days" role="group" aria-label="本週日期"></div>
+    <div class="vw-info"><span></span><span aria-live="polite"></span></div>
+  </div>
+  <div id="vw-list" class="vw-list" hidden></div>
+  <div class="vw-note" role="status"><span>點「完整週表」查看本週行程。</span><button type="button" hidden>重試</button></div>
+  <div class="vw-foot" hidden><span></span><button type="button" aria-controls="vw-list" hidden></button></div>
+</section>
+
 <footer><a class="vt-privacy" href="./privacy.html" rel="privacy-policy">隱私權政策</a></footer>
 </main>
+<script>
+(() => {
+  "use strict";
+  const card = document.getElementById("weekly");
+  const base = "https://vtracker-weekly.blueecho128.chatgpt.site";
+  const texts = {
+    'zh-Hant':['VTuber 直播週表','完整週表','本週日期','今天','一 二 三 四 五 六 日','待定','暫定','這天尚無場次','台灣時間','首版週表，後續異動不更新','正在讀取週表…','暫時無法更新，請開啟完整週表。','重試','顯示全部 # 場','收合','共 # 場'],
+    'zh-Hans':['VTuber 直播周表','完整周表','本周日期','今天','一 二 三 四 五 六 日','待定','暂定','当天暂无场次','台湾时间','仅显示首版，后续变动不更新','正在加载…','暂时无法更新，请打开完整周表。','重试','显示全部 # 场','收起','共 # 场'],
+    en:['VTuber schedule','Full week','This week','Today','Mon Tue Wed Thu Fri Sat Sun','TBA','Tent.','No shows listed for this day','Taipei time','Original schedule only','Loading schedule…','Could not refresh. Open the full week.','Retry','Show all #','Show less','# shows'],
+    ja:['VTuber 配信予定','週間予定','今週','今日','月 火 水 木 金 土 日','未定','仮','この日の予定はありません','台湾時間','初版のみ。変更は反映されません','読み込み中…','更新できません。週間予定をご覧ください。','再試行','全 # 件を表示','閉じる','全 # 件'],
+    ko:['VTuber 방송 일정','전체 보기','이번 주','오늘','월 화 수 목 금 토 일','미정','잠정','이날은 등록된 방송이 없습니다','대만 시간','최초 일정만 표시됩니다','불러오는 중…','새로고침 실패. 전체 일정을 확인하세요.','다시 시도','전체 #개 보기','접기','총 #개']
+  };
+  const q = sel => card.querySelector(sel);
+  const days = q('.vw-days'), list = q('.vw-list'), note = q('.vw-note');
+  const retry = q('.vw-note button'), more = q('.vw-foot button');
+  let data, active, plus = false, loading = false, failed = false;
+  let t, lastCheck = 0;
+  const dateKey = n => new Date(n).toISOString().slice(0,10);
+  const taipei = () => dateKey(Date.now()+28800000);
+  const md = str => Number(str.slice(5,7))+'/'+Number(str.slice(8,10));
+  const total = n => (t===texts.en && n===1)?'1 show':t[15].replace('#',n);
+  function make(tag,cls,label){
+    const el = document.createElement(tag);
+    el.className=cls;
+    if(label!=null)el.textContent=label;
+    return el;
+  }
+  function showEvent(event){
+    const a=make('a','vw-entry');
+    a.href=base+'/?event='+encodeURIComponent(event.id);
+    a.target='_blank'; a.rel='noopener noreferrer'; a.title=event.name+' · '+event.title;
+    const time=make('span','vw-time',event.time||t[5]);
+    if(event.time&&event.tentative)time.append(make('small','',t[6]));
+    const icon=make('span','vw-avatar',Array.from(event.name)[0]);
+    icon.setAttribute('aria-hidden','true');
+    if(event.avatar&&(/^\/avatars\/[a-z0-9_]+\.webp$/i.test(event.avatar)||/^https:\/\/pbs\.twimg\.com\/profile_images\//.test(event.avatar))){
+      const im=make('img','');
+      im.alt=''; im.width=36; im.height=36; im.referrerPolicy='no-referrer';
+      im.onerror=()=>im.remove();
+      im.src=new URL(event.avatar,base).href;
+      icon.append(im);
+    }
+    const text=make('span','vw-title');
+    text.append(make('strong','',event.title), make('span','',event.name));
+    const arrow=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    arrow.setAttribute('viewBox','0 0 18 18');arrow.setAttribute('width','17');arrow.setAttribute('aria-hidden','true');
+    const path=document.createElementNS(arrow.namespaceURI,'path');
+    path.setAttribute('d','m7 4 5 5-5 5');path.setAttribute('fill','none');path.setAttribute('stroke','currentColor');path.setAttribute('stroke-width','1.7');arrow.append(path);
+    a.append(time,icon,text,arrow);
+    return a;
+  }
+  function entries(){
+    const items=data.events.filter(e=>e.date===active);
+    for(const btn of days.children)btn.setAttribute('aria-pressed',String(btn.dataset.day===active));
+    q('.vw-info span:last-child').textContent=md(active)+' · '+total(items.length);
+    more.hidden=items.length<=3;
+    more.setAttribute('aria-expanded',String(plus));
+    more.textContent=plus?t[14]:t[13].replace('#',items.length);
+    let start=0;
+    if(!plus&&active===data.today&&items.length>3){
+      const next=items.findIndex(e=>e.time&&Date.parse(e.date+'T'+e.time+':00+08:00')>=Date.now());
+      if(next>=0)start=Math.min(next,items.length-3);
+    }
+    list.replaceChildren(...(plus?items:items.slice(start,start+3)).map(showEvent));
+    if(!items.length)list.append(make('div','vw-note',t[7]));
+  }
+  function render(){
+    const lang=document.documentElement.lang;
+    t=texts[lang]||texts['zh-Hant'];
+    q('#vw-title span').textContent=t[0]; q('.vw-head a span').textContent=t[1];
+    document.querySelectorAll('[data-week-link]').forEach(node=>node.textContent=t[0]);
+    note.hidden=!!data&&!failed;
+    note.querySelector('span').textContent=failed?t[11]:t[10];
+    retry.textContent=t[12]; retry.hidden=!failed;
+    for(const el of [q('.vw-pick'),list,q('.vw-foot')])el.hidden=!data;
+    if(!data)return;
+    q('.vw-info span').textContent=t[8]+' · UTC+8'; q('.vw-foot span').textContent=t[9];
+    days.setAttribute('aria-label',t[2]);
+    const focused=days.contains(document.activeElement)?document.activeElement.dataset.day:null;
+    const labels=t[4].split(' ');
+    days.replaceChildren(...labels.map((name,i)=>{
+      const date=dateKey(Date.parse(data.week+'T00:00:00Z')+i*86400000);
+      const count=data.events.filter(s=>s.date===date).length;
+      const b=make('button',count?'vw-dot':'');
+      b.type='button'; b.dataset.day=date;
+      if(date===data.today){name=t[3]; b.setAttribute('aria-current','date')}
+      b.setAttribute('aria-controls','vw-list');
+      b.setAttribute('aria-label',name+' '+md(date)+' · '+total(count));
+      b.append(make('span','',name),make('b','',md(date)));
+      b.addEventListener('click',()=>{active=date;plus=false;entries()});
+      return b;
+    }));
+    entries();
+    if(focused)Array.from(days.children).find(b=>b.dataset.day===focused)?.focus({preventScroll:true});
+  }
+  async function refresh(){
+    if(loading)return;
+    loading=true;lastCheck=Date.now();
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),15000);
+    try{
+      const response=await fetch(base+'/api/official',{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:controller.signal});
+      if(!response.ok)throw Error();
+      const next=await response.json();
+      if(!Array.isArray(next.events)||!Number.isFinite(Date.parse(next.week))||!Number.isFinite(Date.parse(next.today)))throw Error();
+      if(!data||data.today!==next.today||data.week!==next.week){active=next.today;plus=false}
+      data=next;failed=false;
+    }catch{
+      if(data&&taipei()!==data.today)data=null;
+      failed=true;
+    }finally{clearTimeout(timeout);loading=false;render()}
+  }
+  const check=()=>{if(!document.hidden&&Date.now()-lastCheck>=((!data||taipei()!==data.today)?30000:300000))refresh()};
+  new MutationObserver(render).observe(document.documentElement,{attributeFilter:['lang']});
+  more.addEventListener('click',()=>{
+    plus=!plus;entries();
+    if(!plus)card.scrollIntoView({block:'nearest'});
+  });
+  retry.addEventListener('click',refresh);
+  document.addEventListener('visibilitychange',check);
+  window.addEventListener('pageshow',check);
+  window.addEventListener('online',refresh);
+  setInterval(check,15000);
+  render();refresh();
+})();
+</script>
 </body>
 </html>
