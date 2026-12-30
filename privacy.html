@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100f20">
+<meta name="referrer" content="no-referrer">
+<title>網站隱私權政策｜V-Tracker</title>
+<meta name="description" content="V-Tracker 官方網站的隱私權政策，說明網站連線、裝置偏好、活動留言、公開回報、廣告 Cookie 及聯絡方式。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='12'%20fill='%239777ef'/%3E%3Cpath%20d='M14%2010L31%2020L14%2030Z'%20fill='white'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--text:#f8f6ff;--soft:#c5bfdc;--link:#d4bfff;--line:#ffffff24;--wide:69rem}
+*{box-sizing:border-box}
+html{background:#100f20;scroll-padding-top:1.5rem}
+body{margin:0;font:1rem/1.83 system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--text);overflow-wrap:anywhere}
+a{color:var(--link);text-underline-offset:.24em;text-decoration-thickness:1px}
+a:hover{color:#fff}
+:focus-visible{outline:3px solid #ddc9ff;outline-offset:4px;border-radius:5px}
+.wrap{width:min(var(--wide),90%);margin:auto}
+header{border-bottom:1px solid var(--line);background:#131122}
+header .wrap,footer .wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;min-height:4.8rem}
+.brand{display:inline-flex;align-items:center;gap:.65rem;color:white;font-weight:740;font-size:1.27rem;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;min-height:44px}
+.brand svg{width:2.1rem;height:2.1rem}
+[hidden]{display:none!important}
+.picker{display:flex;position:relative;align-items:center}
+.picker svg{position:absolute;right:.85rem;pointer-events:none}
+select{appearance:none;-webkit-appearance:none;font:inherit;font-size:.9375rem;line-height:1.3;border-radius:.8rem;padding:.55rem 2.35rem .55rem 1rem;color:var(--text);background:#211e37;border:1px solid #524867;min-height:44px;cursor:pointer}
+.hero{background:radial-gradient(ellipse at 78% 40%,#39236555,transparent 62%),linear-gradient(112deg,#201932,#201a39 65%,#211935);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 26%;gap:4%;align-items:center;padding:clamp(2.2rem,5vw,4.5rem) 0}
+.hero time{display:block;font-size:.9375rem;color:#cebbff;font-weight:580;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2rem,4.1vw,3.35rem);line-height:1.26;letter-spacing:-.02em;margin:.65rem 0 1rem;text-wrap:balance}
+.hero p{max-width:46rem;color:#e1ddef;font-size:1.0625rem}
+.emblem{width:100%;max-width:19rem;justify-self:center;height:auto}
+.layout{display:grid;grid-template-columns:minmax(12rem,15rem) minmax(0,1fr);gap:clamp(2rem,6vw,5.3rem);padding:3.2rem 0 4rem;align-items:start}
+nav{position:sticky;top:1.7rem}
+nav h2{font-size:.94rem;line-height:1.45;color:#cbc4de;padding:0 0 .65rem .95rem;font-weight:600}
+nav a{display:flex;align-items:center;padding:.55rem .9rem;line-height:1.4;min-height:44px;font-size:.975rem;text-decoration:none;color:var(--soft);border-left:2px solid #ffffff26}
+nav a:hover,nav a[aria-current]{color:#ebdeff;background:linear-gradient(90deg,#a682ff24,transparent);border-color:#bd9aff}
+article{min-width:0}
+section+section{margin-top:2.15rem;padding-top:2.15rem;border-top:1px solid var(--line);scroll-margin-top:-1.2rem}
+section h2{font-size:clamp(1.35rem,2vw,1.62rem);line-height:1.45;margin-bottom:.85rem;letter-spacing:-.018em;display:flex;align-items:flex-start;gap:.78rem}
+section svg{color:#c8acff;flex:none;width:1.06em;height:1.06em;margin-top:.2em}
+section p{color:#d6d4e5;font-size:1.04rem}
+p+p{margin-top:.92rem}
+strong{color:#fff;font-weight:630}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+footer .wrap{flex-wrap:wrap;gap:.5rem 1.25rem;padding:1rem 0}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+footer span{margin-right:auto}
+:lang(ko){word-break:keep-all}
+@media(max-width:800px){
+ .layout{display:block;padding:1.8rem 0 3rem}
+ nav{position:static;margin:0 0 2rem;padding-bottom:1.6rem;border-bottom:1px solid var(--line)}
+ nav h2{padding-left:0}
+ nav div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .8rem}
+ nav a{padding:.42rem 0;border:0;font-size:.95rem;text-decoration:underline;text-underline-offset:.25em;color:var(--link)}
+ nav a[aria-current],nav a:hover{background:none}
+ .hero .wrap{grid-template-columns:1fr;position:relative;display:block}
+ .emblem{display:none}
+}
+@media(max-width:470px){
+ header .wrap{min-height:4.25rem;gap:.4rem}
+ .brand{font-size:1.1rem;gap:.5rem}
+ .brand svg{width:1.8rem;height:1.8rem}
+ .hero p,section p{font-size:1rem}
+ select{font-size:.9rem;padding-left:.75rem}
+ .hero .wrap{padding:2rem 0}
+ h1{font-size:1.95rem}
+ footer span{width:100%}
+}
+@media(max-height:490px){nav{position:static}}
+@media print{
+ :root{color-scheme:light}
+ html,body,.hero,header{background:white}
+ body *{color:#111!important}
+ header,nav,.emblem,footer{display:none}
+ .hero .wrap,.layout{display:block;padding:1rem 0}
+ section{break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<a class="brand" href="./index.html"><svg aria-hidden="true" viewBox="0 0 40 40"><defs><linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bcaaff"/><stop offset="1" stop-color="#8845d8"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#violet)"/><path fill="white" d="M14 11Q14 9 16 10L30 18Q33 20 30 22L16 30Q14 31 14 29Z"/></svg>V-Tracker</a>
+<div class="picker" hidden>
+<select id="locale" aria-label="Language">
+<option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option>
+</select><svg aria-hidden="true" width="14" height="10" viewBox="0 0 14 10"><path d="m2 2 5 5 5-5" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+</div>
+</div></header>
+<main>
+<div class="hero">
+<div class="wrap">
+<div>
+<time datetime="2026-12-30" data-text="updated">更新於 2026 年 12 月 30 日</time>
+<h1 data-text="title">網站隱私權政策</h1>
+<p data-text="intro">本政策適用於 V-Tracker 首頁及 Android、iOS／iPadOS 官網，不涵蓋 App 內的資料處理。瀏覽官網無須登入 Google，網站也不會讀取你的 YouTube 訂閱清單。</p>
+</div>
+<svg class="emblem" aria-hidden="true" viewBox="0 0 300 216" fill="none">
+<defs>
+ <linearGradient id="front" x2=".8" y2=".93"><stop stop-color="#a278ff"/><stop offset="1" stop-color="#482697"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#f4eeff"/><stop offset=".5" stop-color="#c4a5ff"/><stop offset="1" stop-color="#9b76ed"/></linearGradient>
+ <radialGradient id="bloom"><stop stop-color="#9562fb" stop-opacity=".43"/><stop offset="1" stop-color="#763edd" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="150" cy="112" rx="140" ry="103" fill="url(#bloom)"/>
+<g transform="rotate(-16 150 112)" stroke="#cbbaff">
+ <ellipse cx="150" cy="112" rx="142" ry="42" stroke-opacity=".4"/>
+ <ellipse cx="150" cy="112" rx="126" ry="65" stroke-opacity=".17"/>
+ <circle cx="46" cy="84" r="4" fill="#d2c2ff" stroke="none"/>
+</g>
+<path d="M150 21Q181 42 218 48L218 102Q218 160 150 194Q82 160 82 102V48Q119 42 150 21Z" fill="url(#front)" stroke="url(#rim)" stroke-width="3"/>
+<path d="M150 35Q178 53 206 58V100Q206 151 150 180Q94 151 94 100V58Q122 53 150 35Z" stroke="#efe8ff" stroke-opacity=".51" stroke-width="1.4"/>
+<path d="M150 36V179Q205 151 205 100V59Q178 53 150 36Z" fill="#311672" fill-opacity=".24"/>
+<path d="M132 100V85a18 18 0 0 1 36 0v15" stroke="#eee6ff" stroke-width="7"/>
+<rect x="119" y="94" width="62" height="46" rx="11" fill="#f6f2ff"/>
+<path d="M145 109Q145 106 148 108L160 115Q163 117 160 119L148 126Q145 128 145 125Z" fill="#6a46c4"/>
+<path d="M15 151C38 190 285 120 286 74" stroke="#d1bbff" stroke-opacity=".88" stroke-width="1.7"/>
+<circle cx="237" cy="111" r="5" fill="#e3d5ff"/>
+<path d="M71 33q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12M247 143q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10M239 36q0 7 7 7-7 0-7 7 0-7-7-7 7 0 7-7" fill="#f2eaff"/>
+</svg>
+</div>
+</div>
+<div class="wrap layout">
+<nav aria-labelledby="toc"><h2 id="toc" data-text="toc">本頁內容</h2><div><a href="#browsing" data-text="browsing">瀏覽網站</a>
+<a href="#preferences" data-text="preferences">裝置上的設定</a>
+<a href="#messages" data-text="messages">活動留言與公開回報</a>
+<a href="#ads" data-text="ads">廣告與 Cookie</a>
+<a href="#retention" data-text="retention">資料保存與處理地區</a>
+<a href="#contact" data-text="contact">你的權利與聯絡方式</a></div></nav>
+<article><section id="browsing" aria-labelledby="h-browsing"><h2 id="h-browsing"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-text="browsing">瀏覽網站</span></h2>
+<p data-copy="browsing0">V-Tracker 開發者透過 <a rel="noreferrer" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> 提供網頁。即使你沒有登入 GitHub，GitHub 仍會為了網站安全記錄並保存連線的 IP 位址。</p>
+<p data-copy="browsing1">Android 官網會向 <a rel="noreferrer" href="https://iconify.design/docs/api/">Iconify</a> 載入下載按鈕的圖示。你的瀏覽器會直接向該服務送出請求，對方可收到 IP 位址、瀏覽器資訊和所請求的圖示路徑。</p>
+<p data-copy="browsing2">點選下載或其他外部連結後，目的網站會依自己的隱私權政策處理資料。</p>
+</section>
+<section id="preferences" aria-labelledby="h-preferences"><h2 id="h-preferences"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 7h6m4 0h8M3 17h10m4 0h4"/><circle cx="11" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg><span data-text="preferences">裝置上的設定</span></h2>
+<p data-copy="preferences0">iOS／iPadOS 官網使用瀏覽器的本機儲存空間（localStorage），記住顯示語言與 12／24 小時制。這些設定會保留到你更改設定、清除網站資料或瀏覽器移除資料為止。</p>
+<p data-copy="preferences1">你可以在瀏覽器中封鎖或清除網站資料。下次造訪時可能需要重新設定偏好。時鐘與活動倒數都在裝置上計算。</p>
+</section>
+<section id="messages" aria-labelledby="h-messages"><h2 id="h-messages"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 17V6q0-2 2-2h12q2 0 2 2v10q0 2-2 2h-8l-6 3zM8 9h8m-8 4h5"/></svg><span data-text="messages">活動留言與公開回報</span></h2>
+<p data-copy="messages0"><strong>活動留言。</strong> 查看或送出祝福時，瀏覽器會連線到 <a rel="noreferrer" href="https://www.cloudflare.com/privacypolicy/">Cloudflare Workers</a>。送出後，系統會儲存留言文字與審核狀態，供篩選、審核及展示。符合規則的留言可能立即公開，其他留言可能由開發者審核後公開。</p>
+<p data-copy="messages1"><strong>問題回報。</strong> 提交 GitHub Issues 時，帳號名稱、內容和附件會公開，供開發者排查問題及評估建議。截圖請先遮住個人資料，切勿附上密碼、驗證碼或授權憑證。</p>
+<p data-copy="messages2">留言和回報都由你決定是否送出。即使不送出，仍可瀏覽網站。</p>
+</section>
+<section id="ads" aria-labelledby="h-ads"><h2 id="h-ads"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9q0 4 4 4 0 5 5 5z"/><circle cx="9" cy="10" r=".6"/><circle cx="14" cy="15" r=".6"/><circle cx="8" cy="15" r=".6"/><path d="M19 3h.1M21 7h.1"/></svg><span data-text="ads">廣告與 Cookie</span></h2>
+<p data-copy="ads0">若頁面啟用 Google AdSense，瀏覽器可能會將網頁網址、IP 位址和裝置資訊傳給 Google。Google、合作夥伴及其他廣告聯播網可能讀寫 Cookie，依據你先前在本站或其他網站的瀏覽活動選擇廣告、衡量成效並防範濫用。</p>
+<p data-copy="ads1">你可以在 <a rel="noreferrer" href="https://adssettings.google.com/">Google 廣告設定</a> 關閉個人化廣告，或透過 <a rel="noreferrer" href="https://optout.aboutads.info/">AdChoices</a> 停用部分第三方業者的個人化廣告。瀏覽器也可以限制或刪除 Cookie。關閉個人化後，仍可能看到廣告。</p>
+<p data-copy="ads2"><a rel="noreferrer" href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作網站的資料</a> · <a rel="noreferrer" href="https://support.google.com/adsense/answer/94149">第三方廣告供應商資訊</a></p>
+</section>
+<section id="retention" aria-labelledby="h-retention"><h2 id="h-retention"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg><span data-text="retention">資料保存與處理地區</span></h2>
+<p data-copy="retention0">活動結束後，頁面會停止顯示活動。這不代表伺服器上的留言已自動刪除。GitHub 上的公開回報可能持續可見，直到作者或管理者移除相關內容。公開內容可能已被其他人複製。</p>
+<p data-copy="retention1">服務供應商可能在台灣以外的地區處理資料。連線紀錄與廣告資料的保存期限依各供應商的政策和設定而定。清除瀏覽器資料無法刪除已送出的留言或回報。</p>
+</section>
+<section id="contact" aria-labelledby="h-contact"><h2 id="h-contact"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span data-text="contact">你的權利與聯絡方式</span></h2>
+<p data-copy="contact0">你可以向 V-Tracker 開發者請求查詢、閱覽、取得複本、補充或更正個人資料，也可以請求刪除資料，或停止蒐集、處理及利用。</p>
+<p data-copy="contact1"><a rel="noreferrer" href="https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20">透過 GitHub 聯絡開發者</a>。這是公開討論區。請只說明請求類型，不要張貼個資或重貼原留言。若需核對身分或提供細節，請先向開發者索取私下聯絡方式。</p>
+<p data-copy="contact2">政策修訂時，會在本頁更新內容與日期。</p>
+</section></article>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 V-Tracker</span><a href="./index.html" data-text="home">官方首頁</a><a href="#top" data-text="top">回到頂端</a></div></footer>
+<script>
+(() => {
+ const locales = {"zh-Hant":{"title":"網站隱私權政策","updated":"更新於 2026 年 12 月 30 日","home":"官方首頁","toc":"本頁內容","top":"回到頂端","intro":"本政策適用於 V-Tracker 首頁及 Android、iOS／iPadOS 官網，不涵蓋 App 內的資料處理。瀏覽官網無須登入 Google，網站也不會讀取你的 YouTube 訂閱清單。","browsing":"瀏覽網站","browsing0":["V-Tracker 開發者透過 ",{"url":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","text":"GitHub Pages"}," 提供網頁。即使你沒有登入 GitHub，GitHub 仍會為了網站安全記錄並保存連線的 IP 位址。"],"browsing1":["Android 官網會向 ",{"url":"https://iconify.design/docs/api/","text":"Iconify"}," 載入下載按鈕的圖示。你的瀏覽器會直接向該服務送出請求，對方可收到 IP 位址、瀏覽器資訊和所請求的圖示路徑。"],"browsing2":["點選下載或其他外部連結後，目的網站會依自己的隱私權政策處理資料。"],"preferences":"裝置上的設定","preferences0":["iOS／iPadOS 官網使用瀏覽器的本機儲存空間（localStorage），記住顯示語言與 12／24 小時制。這些設定會保留到你更改設定、清除網站資料或瀏覽器移除資料為止。"],"preferences1":["你可以在瀏覽器中封鎖或清除網站資料。下次造訪時可能需要重新設定偏好。時鐘與活動倒數都在裝置上計算。"],"messages":"活動留言與公開回報","messages0":[{"text":"活動留言。"}," 查看或送出祝福時，瀏覽器會連線到 ",{"url":"https://www.cloudflare.com/privacypolicy/","text":"Cloudflare Workers"},"。送出後，系統會儲存留言文字與審核狀態，供篩選、審核及展示。符合規則的留言可能立即公開，其他留言可能由開發者審核後公開。"],"messages1":[{"text":"問題回報。"}," 提交 GitHub Issues 時，帳號名稱、內容和附件會公開，供開發者排查問題及評估建議。截圖請先遮住個人資料，切勿附上密碼、驗證碼或授權憑證。"],"messages2":["留言和回報都由你決定是否送出。即使不送出，仍可瀏覽網站。"],"ads":"廣告與 Cookie","ads0":["若頁面啟用 Google AdSense，瀏覽器可能會將網頁網址、IP 位址和裝置資訊傳給 Google。Google、合作夥伴及其他廣告聯播網可能讀寫 Cookie，依據你先前在本站或其他網站的瀏覽活動選擇廣告、衡量成效並防範濫用。"],"ads1":["你可以在 ",{"url":"https://adssettings.google.com/","text":"Google 廣告設定"}," 關閉個人化廣告，或透過 ",{"url":"https://optout.aboutads.info/","text":"AdChoices"}," 停用部分第三方業者的個人化廣告。瀏覽器也可以限制或刪除 Cookie。關閉個人化後，仍可能看到廣告。"],"ads2":[{"url":"https://policies.google.com/technologies/partner-sites","text":"Google 如何使用合作網站的資料"}," · ",{"url":"https://support.google.com/adsense/answer/94149","text":"第三方廣告供應商資訊"}],"retention":"資料保存與處理地區","retention0":["活動結束後，頁面會停止顯示活動。這不代表伺服器上的留言已自動刪除。GitHub 上的公開回報可能持續可見，直到作者或管理者移除相關內容。公開內容可能已被其他人複製。"],"retention1":["服務供應商可能在台灣以外的地區處理資料。連線紀錄與廣告資料的保存期限依各供應商的政策和設定而定。清除瀏覽器資料無法刪除已送出的留言或回報。"],"contact":"你的權利與聯絡方式","contact0":["你可以向 V-Tracker 開發者請求查詢、閱覽、取得複本、補充或更正個人資料，也可以請求刪除資料，或停止蒐集、處理及利用。"],"contact1":[{"url":"https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20","text":"透過 GitHub 聯絡開發者"},"。這是公開討論區。請只說明請求類型，不要張貼個資或重貼原留言。若需核對身分或提供細節，請先向開發者索取私下聯絡方式。"],"contact2":["政策修訂時，會在本頁更新內容與日期。"]},"zh-Hans":{"title":"网站隐私政策","updated":"更新于 2026 年 12 月 30 日","home":"官网首页","toc":"本页内容","top":"回到顶部","intro":"本政策适用于 V-Tracker 首页及 Android、iOS／iPadOS 官网，不涵盖 App 内的数据处理。浏览官网无需登录 Google，网站也不会读取你的 YouTube 订阅列表。","browsing":"浏览网站","browsing0":["V-Tracker 开发者通过 ",{"url":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","text":"GitHub Pages"}," 提供网页。即使你没有登录 GitHub，GitHub 也会出于安全目的记录并保存访问者的 IP 地址。"],"browsing1":["Android 官网从 ",{"url":"https://iconify.design/docs/api/","text":"Iconify"}," 加载下载按钮图标。浏览器会直接向该服务发送请求，对方可以收到 IP 地址、浏览器信息和请求的图标路径。"],"browsing2":["点击下载或其他外部链接后，目标网站会按照自己的隐私政策处理数据。"],"preferences":"设备上的设置","preferences0":["iOS／iPadOS 官网使用浏览器的本地存储空间（localStorage）记住显示语言和 12／24 小时制。这些设置会保留到你更改设置、清除网站数据或浏览器移除数据为止。"],"preferences1":["你可以在浏览器中阻止或清除网站数据。下次访问时可能需要重新设置偏好。时钟和活动倒计时都在设备上计算。"],"messages":"活动留言与公开反馈","messages0":[{"text":"活动留言。"}," 查看或发送祝福时，浏览器会连接 ",{"url":"https://www.cloudflare.com/privacypolicy/","text":"Cloudflare Workers"},"。提交后，系统会保存留言文字和审核状态，用于筛选、审核和展示。符合规则的留言可能立即公开，其他留言可能经开发者审核后公开。"],"messages1":[{"text":"问题反馈。"}," 提交 GitHub Issues 时，账号名、内容和附件会公开，供开发者排查问题和评估建议。请先遮盖截图中的个人信息，切勿提供密码、验证码或授权令牌。"],"messages2":["留言和反馈均为自愿提交。即使不提交，仍可浏览网站。"],"ads":"广告与 Cookie","ads0":["如果页面启用 Google AdSense，浏览器可能会将网页网址、IP 地址和设备信息发给 Google。Google、合作伙伴及其他广告网络可能读写 Cookie，根据你在本站或其他网站的浏览历史选择广告、衡量效果并防范滥用。"],"ads1":["你可以在 ",{"url":"https://adssettings.google.com/","text":"Google 广告设置"}," 关闭个性化广告，或通过 ",{"url":"https://optout.aboutads.info/","text":"AdChoices"}," 停用部分第三方提供的个性化广告。浏览器也可以限制或删除 Cookie。关闭个性化后，仍可能看到广告。"],"ads2":[{"url":"https://policies.google.com/technologies/partner-sites","text":"Google 如何使用合作网站的数据"}," · ",{"url":"https://support.google.com/adsense/answer/94149","text":"第三方广告供应商信息"}],"retention":"数据保存与处理地区","retention0":["活动结束后，页面会停止显示活动。这不代表服务器上的留言已自动删除。GitHub 上的公开反馈可能持续可见，直到作者或管理员删除相关内容。公开内容可能已被他人复制。"],"retention1":["服务提供商可能在台湾以外的地区处理数据。连接记录和广告数据的保存期限取决于各服务商的政策和设置。清除浏览器数据无法删除已提交的留言或反馈。"],"contact":"你的权利与联系方式","contact0":["你可以向 V-Tracker 开发者申请查询、查阅、获取副本、补充或更正个人信息，也可以申请删除信息，或停止收集、处理及使用。"],"contact1":[{"url":"https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20","text":"通过 GitHub 联系开发者"},"。这是公开讨论区。请只说明请求类型，切勿发布个人信息或重新贴出原留言。若需核实身份或提供详情，请先向开发者索取私下联系方式。"],"contact2":["政策修订时，本页会更新内容和日期。"]},"en":{"title":"Website Privacy Policy","updated":"Updated December 30, 2026","home":"Home","toc":"On this page","top":"Back to top","intro":"This policy covers the V-Tracker home page and the Android and iOS/iPadOS websites. You can browse without signing in to Google. These pages do not read your YouTube subscriptions. This policy does not cover sign-in, permissions or data use inside the apps.","browsing":"Browsing the sites","browsing0":["The V-Tracker developer hosts these pages on ",{"url":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","text":"GitHub Pages"},". GitHub logs and stores visitors’ IP addresses for security, even if they are not signed in."],"browsing1":["The Android site loads download icons from ",{"url":"https://iconify.design/docs/api/","text":"Iconify"},". Your browser requests the icons directly, so Iconify can receive your IP address, browser details and the path of the icon requested."],"browsing2":["When you follow a download link or another external link, the destination site handles your data under its own privacy policy."],"preferences":"Device preferences","preferences0":["The iOS/iPadOS site uses browser storage (localStorage) to remember your language and 12- or 24-hour clock preference. These settings stay in your browser until you change them, clear site data or the browser removes them."],"preferences1":["You can block or clear site data in your browser. You may need to set your preferences again. The clock and event countdowns run on your device."],"messages":"Messages and public reports","messages0":[{"text":"Event messages."}," Viewing or submitting messages connects your browser to ",{"url":"https://www.cloudflare.com/privacypolicy/","text":"Cloudflare Workers"},". The service stores submitted text and its review status for filtering, moderation and display. Messages that pass automatic checks may appear publicly right away. The developer may review others before publication."],"messages1":[{"text":"Issue reports."}," When you submit a GitHub issue, your username, post and attachments become public. The developer uses them to investigate problems and consider suggestions. Hide personal details in screenshots and never include passwords, verification codes or access tokens."],"messages2":["Both activities are optional. You can browse the sites without posting anything."],"ads":"Advertising and cookies","ads0":["If a page uses Google AdSense, your browser may send Google the page URL, IP address and device information. Google, its partners and other ad networks may read or set cookies to select ads based on past visits to this or other sites, measure performance and prevent abuse."],"ads1":["You can turn off personalized ads in ",{"url":"https://adssettings.google.com/","text":"Google Ads Settings"}," or opt out for participating third parties through ",{"url":"https://optout.aboutads.info/","text":"AdChoices"},". Your browser can also block or delete cookies. You may still see ads after turning off personalization."],"ads2":[{"url":"https://policies.google.com/technologies/partner-sites","text":"How Google uses data from partner sites"}," · ",{"url":"https://support.google.com/adsense/answer/94149","text":"Third-party ad vendors"}],"retention":"Retention and location","retention0":["The event disappears from the site when it ends. Its messages may remain on the server. Public GitHub reports may stay visible until the author or a moderator removes the content. Other people may have copied public posts."],"retention1":["Providers may process data outside Taiwan. Their policies and settings determine how long they keep connection logs and advertising data. Clearing browser data does not remove messages or reports you submitted."],"contact":"Your rights and contact","contact0":["You may ask the V-Tracker developer to let you review, copy, complete or correct your personal data. You may also request deletion or ask the developer to stop collecting, processing or using it."],"contact1":[{"url":"https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20","text":"Contact the developer on GitHub"},". This is a public forum. State only the type of request. Do not post personal details or repeat your original message. Ask for a private channel first if verification or more details are needed."],"contact2":["When this policy changes, the revised text and date will appear here."]},"ja":{"title":"ウェブサイトのプライバシーポリシー","updated":"更新日 2026年12月30日","home":"公式ホーム","toc":"目次","top":"ページ上部へ","intro":"本ポリシーは V-Tracker の公式トップページ、Android 版と iOS／iPadOS 版の公式サイトに適用されます。閲覧時に Google へのログインは不要で、サイトが YouTube の登録チャンネルを読み取ることもありません。アプリ内のログイン、権限の付与、データの取り扱いは対象外です。","browsing":"サイトの閲覧","browsing0":["V-Tracker の開発者は ",{"url":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","text":"GitHub Pages"}," でページを公開しています。GitHub はログインの有無にかかわらず、セキュリティのために訪問者の IP アドレスを記録し、保存します。"],"browsing1":["Android 版サイトはダウンロードボタンのアイコンを ",{"url":"https://iconify.design/docs/api/","text":"Iconify"}," から取得します。ブラウザが直接リクエストを送るため、IP アドレス、ブラウザ情報、アイコンのパスが同サービスに伝わる場合があります。"],"browsing2":["ダウンロード先などの外部サイトでは、リンク先のプライバシーポリシーが適用されます。"],"preferences":"端末に保存される設定","preferences0":["iOS／iPadOS 版サイトは、ブラウザのローカルストレージ（localStorage）に表示言語と時計の 12／24 時間表示の設定を保存します。設定の変更やサイトデータの消去、ブラウザによる削除まで保持されます。"],"preferences1":["ブラウザでサイトデータの保存をブロックしたり、データを削除したりできます。次回は再設定が必要になる場合があります。時計とイベントのカウントダウンは端末上で動作します。"],"messages":"メッセージと公開報告","messages0":[{"text":"イベントの投稿。"}," メッセージの閲覧や送信時に ",{"url":"https://www.cloudflare.com/privacypolicy/","text":"Cloudflare Workers"}," に接続します。システムは投稿の選別、審査、表示のために本文と審査状況を保存します。自動チェックを通過した投稿はすぐに公開される場合があります。開発者が確認してから公開する場合もあります。"],"messages1":[{"text":"不具合報告。"}," GitHub Issues に投稿すると、ユーザー名、本文、添付ファイルが公開されます。開発者は問題の調査や提案の検討に利用します。画像内の個人情報は隠し、パスワード、認証コード、アクセストークンは記載しないでください。"],"messages2":["投稿や報告は任意です。投稿しなくてもサイトを閲覧できます。"],"ads":"広告と Cookie","ads0":["Google AdSense を利用するページでは、URL、IP アドレス、端末情報が Google に送信される場合があります。Google とパートナー、他の広告ネットワークは、当サイトや他のサイトの閲覧履歴に応じた広告の選択、効果測定、不正防止のために Cookie を読み書きすることがあります。"],"ads1":[{"url":"https://adssettings.google.com/","text":"Google 広告設定"}," で広告のパーソナライズを無効にできます。",{"url":"https://optout.aboutads.info/","text":"AdChoices"}," では参加事業者の設定も変更できます。ブラウザで Cookie の制限や削除も可能です。無効にしても広告が表示されることがあります。"],"ads2":[{"url":"https://policies.google.com/technologies/partner-sites","text":"Google によるパートナーサイトの情報の利用"}," · ",{"url":"https://support.google.com/adsense/answer/94149","text":"第三者広告配信事業者"}],"retention":"保存期間と処理地域","retention0":["イベント終了後はサイト上の表示が終了しますが、投稿がサーバーに残る場合があります。GitHub の公開報告は投稿者や管理者が削除するまで閲覧できる場合があります。公開された内容は他の人が複製している可能性があります。"],"retention1":["サービス提供者は台湾以外でデータを処理する場合があります。接続記録や広告データの保存期間は各社の方針と設定によります。ブラウザのデータを消去しても、送信済みの投稿や報告は削除されません。"],"contact":"権利とお問い合わせ","contact0":["V-Tracker の開発者に、ご自身の個人情報の照会、閲覧、複製、補足、訂正、削除や、収集、処理、利用の停止を請求できます。"],"contact1":[{"url":"https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20","text":"GitHub で開発者に連絡"},"。投稿は公開されます。依頼の種類だけを記載し、個人情報や元のメッセージは投稿しないでください。本人確認や詳細の連絡が必要な場合は、先に非公開の連絡手段をお問い合わせください。"],"contact2":["改定時は本ページの内容と更新日を変更します。"]},"ko":{"title":"웹사이트 개인정보 처리방침","updated":"최종 수정일 2026년 12월 30일","home":"공식 홈","toc":"목차","top":"맨 위로","intro":"이 방침은 V-Tracker 공식 홈페이지와 Android 및 iOS/iPadOS 공식 웹사이트에 적용됩니다. Google에 로그인하지 않아도 방문할 수 있으며, 웹사이트는 YouTube 구독 목록을 읽지 않습니다. 앱 내 로그인, 권한 부여 및 데이터 처리는 이 방침의 적용 대상에서 제외됩니다.","browsing":"웹사이트 방문","browsing0":["V-Tracker 개발자는 ",{"url":"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement","text":"GitHub Pages"},"에서 웹사이트를 운영합니다. GitHub는 로그인 여부에 관계없이 보안을 위해 방문자의 IP 주소를 기록하고 보관합니다."],"browsing1":["Android 사이트는 ",{"url":"https://iconify.design/docs/api/","text":"Iconify"},"에서 다운로드 버튼 아이콘을 불러옵니다. 브라우저가 직접 요청을 보내므로 IP 주소, 브라우저 정보 및 요청한 아이콘 경로가 해당 서비스에 전달될 수 있습니다."],"browsing2":["다운로드 링크 등 외부 링크를 열면 이동한 사이트의 개인정보 처리방침이 적용됩니다."],"preferences":"기기에 저장되는 설정","preferences0":["iOS/iPadOS 사이트는 브라우저의 로컬 저장소(localStorage)에 표시 언어와 12시간제 또는 24시간제 설정을 저장합니다. 설정을 변경하거나 사이트 데이터를 지우거나 브라우저가 삭제할 때까지 보관됩니다."],"preferences1":["브라우저에서 사이트 데이터 저장을 차단하거나 데이터를 삭제할 수 있습니다. 다음 방문 시 설정을 다시 선택해야 할 수 있습니다. 시계와 행사 카운트다운은 기기에서 작동합니다."],"messages":"행사 메시지와 공개 제보","messages0":[{"text":"행사 메시지."}," 메시지를 보거나 보내면 브라우저가 ",{"url":"https://www.cloudflare.com/privacypolicy/","text":"Cloudflare Workers"},"에 연결됩니다. 시스템은 필터링, 검토 및 게시를 위해 전송한 글과 검토 상태를 저장합니다. 자동 검사를 통과하면 즉시 공개될 수 있으며, 개발자가 검토한 뒤 공개할 수도 있습니다."],"messages1":[{"text":"문제 신고."}," GitHub Issues에 게시하면 사용자 이름, 글과 첨부 파일이 공개됩니다. 개발자는 이를 문제 조사와 제안 검토에 사용합니다. 스크린샷에 있는 개인정보는 가리고 비밀번호, 인증 코드 또는 액세스 토큰은 첨부하지 마세요."],"messages2":["메시지와 제보는 선택 사항입니다. 글을 올리지 않아도 사이트를 이용할 수 있습니다."],"ads":"광고 및 쿠키","ads0":["Google AdSense를 사용하는 페이지에서는 URL, IP 주소, 기기 정보가 Google에 전송될 수 있습니다. Google, 협력사와 다른 광고 네트워크는 이 사이트나 다른 사이트의 방문 기록에 따라 광고를 선택하고 효과를 측정하며 부정 사용을 방지하기 위해 쿠키를 읽거나 저장할 수 있습니다."],"ads1":[{"url":"https://adssettings.google.com/","text":"Google 광고 설정"},"에서 개인 맞춤 광고를 끄거나 ",{"url":"https://optout.aboutads.info/","text":"AdChoices"},"에서 참여 업체의 개인 맞춤 광고를 거부할 수 있습니다. 브라우저에서 쿠키를 제한하거나 삭제할 수도 있습니다. 맞춤 설정을 꺼도 광고가 표시될 수 있습니다."],"ads2":[{"url":"https://policies.google.com/technologies/partner-sites","text":"Google의 파트너 사이트 데이터 사용 방식"}," · ",{"url":"https://support.google.com/adsense/answer/94149","text":"제3자 광고 업체 정보"}],"retention":"보관 기간 및 처리 지역","retention0":["행사가 끝나면 행사 화면은 사라지지만 메시지는 서버에 남을 수 있습니다. GitHub 공개 제보는 작성자나 관리자가 삭제할 때까지 표시될 수 있습니다. 다른 사람이 공개된 내용을 복사했을 수도 있습니다."],"retention1":["서비스 제공업체는 대만 이외의 지역에서 데이터를 처리할 수 있습니다. 접속 기록과 광고 데이터의 보관 기간은 각 업체의 정책 및 설정에 따릅니다. 브라우저 데이터를 삭제해도 제출한 메시지나 제보는 삭제되지 않습니다."],"contact":"이용자 권리 및 문의","contact0":["V-Tracker 개발자에게 개인정보 조회, 열람, 사본 제공, 보완, 정정, 삭제 또는 수집, 처리, 이용 중지를 요청할 수 있습니다."],"contact1":[{"url":"https://github.com/harry901125-cyber/VTracker-Web/issues/new?title=%5BPrivacy%5D%20","text":"GitHub에서 개발자에게 문의하기"},". 공개 게시판이므로 요청 유형만 적어 주세요. 개인정보나 원래 메시지를 게시하지 마세요. 본인 확인이나 세부 정보 전달이 필요하면 먼저 비공개 연락 방법을 문의하세요."],"contact2":["방침이 변경되면 이 페이지의 내용과 수정일을 갱신합니다."]}};
+ const selector = document.getElementById('locale');
+ const nav = [...document.querySelectorAll('nav a')];
+ const headings = [...document.querySelectorAll('article section')];
+ function markSection(){
+   const threshold = Math.min(150, window.innerHeight * .33);
+   let active = 0;
+   headings.forEach((el,i) => { if (el.getBoundingClientRect().top <= threshold) active = i; });
+   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight-3) active = headings.length-1;
+   nav.forEach((a,i) => { if (i===active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); });
+ }
+ function render(code){
+   const lang = Object.prototype.hasOwnProperty.call(locales,code) ? code : 'zh-Hant';
+   const words = locales[lang];
+   selector.value=lang;
+   document.documentElement.lang=lang;
+   document.title=words.title+' | V-Tracker';
+   document.querySelectorAll('[data-text]').forEach(el => {
+     el.textContent=words[el.dataset.text];
+   });
+   document.querySelectorAll('[data-copy]').forEach(el => {
+     el.replaceChildren();
+     for (const part of words[el.dataset.copy]) {
+       if(typeof part==='string'){el.append(part);continue;}
+       const tag=document.createElement(part.url?'a':'strong');
+       if(part.url){tag.href=part.url;tag.rel='noreferrer';}
+       tag.textContent=part.text;
+       el.appendChild(tag);
+     }
+   });
+   markSection();
+ }
+ selector.addEventListener('change',()=>{
+   render(selector.value);
+   const url=new URL(location.href);
+   if(selector.value==='zh-Hant')url.searchParams.delete('lang');else url.searchParams.set('lang',selector.value);
+   try {history.replaceState(null,'',url);} catch {}
+ });
+ render(new URLSearchParams(location.search).get('lang'));
+ selector.parentElement.hidden=false;
+ window.addEventListener('scroll',markSection,{passive:true});
+ window.addEventListener('resize',markSection);
+})();
+</script>
+</body>
+</html>
