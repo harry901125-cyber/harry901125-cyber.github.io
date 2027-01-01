@@ -149,7 +149,15 @@ iOS / iPadOS</a>
   <div class="vw-foot" hidden><span></span><button type="button" aria-controls="vw-list" hidden></button></div>
 </section>
 
-<footer><a class="vt-privacy" href="./privacy.html" rel="privacy-policy">隱私權政策</a></footer>
+<footer>
+  <a class="vt-privacy" href="./privacy.html" rel="privacy-policy">隱私權政策</a>
+  <div>© <span id="year"></span> V-Tracker</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
 </main>
 <script>
 (() => {
